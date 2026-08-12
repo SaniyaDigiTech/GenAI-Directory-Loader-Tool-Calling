@@ -1,0 +1,31 @@
+ 						GIT/Github-Command
+
+1-Create new repo with name
+2- Open Terminal and write the command for the GitHub access
+
+*First time to run this command
+
+git init- for inititalize 
+git status -for status 
+git add filename.css/html/py - if you want to add file
+git add. -add all files
+git commit -m"demo file for github" - for tag and add commit 
+  --> if user not login first login with the Google email id and password with the same GitHub account
+ git config --global user.email  digitalsaniyapatel@gmail.com
+git config --global user.name SaniyaDigiTech
+git commit -m "demo file for GitHub" - for the commit
+git branch -M main - for braching must be on capital M
+git remote add origin (GitHub repo link)
+git push -u origin main <-- This is the last Step to push on GitHub repo
+
+
+*Second time to run this command
+
+git status
+git add.
+git commit -m "update"
+git branch(optional)
+git push -u origin main
+
+
+
