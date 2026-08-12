@@ -31,9 +31,9 @@ def search_pdf(que: str):
 
     result = []
 
-    for i in pdf_docs:
+    for i in pdf_loader:
 
-        if que.lower() in i.page_content.lower():
+        if question.lower() in i.page_content.lower():
             result.append(i.page_content)
 
     if result:
@@ -58,9 +58,9 @@ def search_text(que: str):
 
     result = []
 
-    for i in text_docs:
+    for i in text_loader:
 
-        if que.lower() in i.page_content.lower():
+        if question.lower() in i.page_content.lower():
             result.append(i.page_content)
 
     if result:
@@ -74,8 +74,8 @@ llm = ChatGroq(model="llama-3.3-70b-versatile",temperature=0,api_key=api_key)
 llm_tool = llm.bind_tools([search_pdf,search_text])
 
 #question
-que=input("How can i help you today?")
-message=[HumanMessage(content=que)]
+question=input("How can i help you today?")
+message=[HumanMessage(content=question)]
 
 response=llm_tool.invoke(message)
 print("\nLLM Decided:")
